@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.1" xmlns:uml="http://schema.omg.org/spec/UML/2.1" xmlns:xmi="http://schema.omg.org/spec/XMI/2.1">
+  <xmi:Documentation exporter="Enterprise Architect" exporterVersion="6.5"/>
+  <uml:Model xmi:type="uml:Model" name="Scenario2_Flashcard_SmartReview_Amirhossein_Shoorizadeh_40331025" visibility="public">
+    <packagedElement xmi:type="uml:Package" xmi:id="EAPK_8CEB87675A34" name="Scenario2_Flashcard_SmartReview_Amirhossein_Shoorizadeh_40331025">
+      <packagedElement xmi:type="uml:Package" xmi:id="EAPK_0D2DE527020C" name="01_UseCase_Model">
+        <packagedElement xmi:type="uml:Actor" xmi:id="EAID_469302352534" name="Student" visibility="public"/>
+        <packagedElement xmi:type="uml:Actor" xmi:id="EAID_DCE295ED9055" name="AssessmentService" visibility="public"/>
+        <packagedElement xmi:type="uml:Actor" xmi:id="EAID_ED6784B3BF6B" name="AuthService" visibility="public"/>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_7A8D3E9ED7F7" name="Create Flashcard from Question" visibility="public">
+        </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_E378E9BFD0C8" name="Create Flashcard from Personal Note" visibility="public">
+        </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_2B3E552A2A95" name="Fetch Question &amp; Answer Content" visibility="public">
+        </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_14AC81388555" name="Initialize Due Date to Current UTC" visibility="public">
+        </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_36BB41160C72" name="Manage Flashcards" visibility="public">
+        </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_3A95A0E7AF50" name="View Review History" visibility="public">
+        </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_2CCBCEC65954" name="View Due Flashcards Queue" visibility="public">
+        </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_00AF7AD38A3C" name="Submit Recall Result" visibility="public">
+        </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_8CD3D1B90960" name="Calculate Next Review Interval" visibility="public">
+        </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_35862BE8CC34" name="Authenticate Student Token" visibility="public">
+        </packagedElement>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_809121A8E3F0" client="EAID_7A8D3E9ED7F7" supplier="EAID_2B3E552A2A95" name="include"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_3E60C07981B4" client="EAID_7A8D3E9ED7F7" supplier="EAID_14AC81388555" name="include"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_B171CA50DE0C" client="EAID_E378E9BFD0C8" supplier="EAID_14AC81388555" name="include"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_0CB5262D6EE2" client="EAID_00AF7AD38A3C" supplier="EAID_8CD3D1B90960" name="include"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_95D4ED9DA653" client="EAID_00AF7AD38A3C" supplier="EAID_35862BE8CC34" name="include"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_8A6B71B7D65C" client="EAID_2CCBCEC65954" supplier="EAID_35862BE8CC34" name="include"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_23C56481D88C" client="EAID_3A95A0E7AF50" supplier="EAID_36BB41160C72" name="extend"/>
+        <packagedElement xmi:type="uml:Association" xmi:id="EAID_D6497D8A343F" visibility="public">
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_4B1F3E1CDC63" type="EAID_469302352534" association="EAID_D6497D8A343F"/>
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_B71ACCAF1BFD" type="EAID_7A8D3E9ED7F7" association="EAID_D6497D8A343F"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Association" xmi:id="EAID_71D81EFD6E5A" visibility="public">
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_9C95C8C03312" type="EAID_469302352534" association="EAID_71D81EFD6E5A"/>
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_0A83D58913FE" type="EAID_E378E9BFD0C8" association="EAID_71D81EFD6E5A"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Association" xmi:id="EAID_DE811441A53F" visibility="public">
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_A86EC6834669" type="EAID_469302352534" association="EAID_DE811441A53F"/>
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_98F4B35223BD" type="EAID_36BB41160C72" association="EAID_DE811441A53F"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Association" xmi:id="EAID_F72239FF6850" visibility="public">
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_8DBB95B9785E" type="EAID_469302352534" association="EAID_F72239FF6850"/>
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_75E4AEED8E63" type="EAID_2CCBCEC65954" association="EAID_F72239FF6850"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Association" xmi:id="EAID_BA2EB2B680DC" visibility="public">
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_733DAA341512" type="EAID_469302352534" association="EAID_BA2EB2B680DC"/>
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_E7B302C98E8E" type="EAID_00AF7AD38A3C" association="EAID_BA2EB2B680DC"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Association" xmi:id="EAID_56747CB280EF" visibility="public">
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_D45ABC69CBC3" type="EAID_DCE295ED9055" association="EAID_56747CB280EF"/>
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_A01AED620750" type="EAID_2B3E552A2A95" association="EAID_56747CB280EF"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Association" xmi:id="EAID_F1AFEA2CB2CD" visibility="public">
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_B79D034D58C9" type="EAID_ED6784B3BF6B" association="EAID_F1AFEA2CB2CD"/>
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_C20BA74F7E9F" type="EAID_35862BE8CC34" association="EAID_F1AFEA2CB2CD"/>
+        </packagedElement>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="EAPK_F427C154276E" name="02_Activity_Model">
+        <packagedElement xmi:type="uml:Activity" xmi:id="EAID_0EB103F0AFF4" name="Flashcard_Smart_Review_And_Scheduling" visibility="public">
+          <group xmi:type="uml:ActivityPartition" xmi:id="EAID_40156FFEE8AF" name="Student / FlashcardUI"/>
+          <group xmi:type="uml:ActivityPartition" xmi:id="EAID_BD117E68B819" name="FlashcardController"/>
+          <group xmi:type="uml:ActivityPartition" xmi:id="EAID_7CD27984245E" name="SpacedRepetitionScheduler"/>
+          <group xmi:type="uml:ActivityPartition" xmi:id="EAID_D720D28EFB25" name="Flashcard &amp; ReviewRecord"/>
+          <node xmi:type="uml:InitialNode" xmi:id="EAID_0DAD40F92EC4" name="Initial"/>
+          <node xmi:type="uml:OpaqueAction" xmi:id="EAID_8F34CFE422A5" name="OpenDueQueue"/>
+          <node xmi:type="uml:OpaqueAction" xmi:id="EAID_945A5A904636" name="LoadDueCards"/>
+          <node xmi:type="uml:OpaqueAction" xmi:id="EAID_7C91726F634A" name="QueryDue"/>
+          <node xmi:type="uml:DecisionNode" xmi:id="EAID_7689FACB2808" name="HasDueCheck"/>
+          <node xmi:type="uml:OpaqueAction" xmi:id="EAID_C77FC91A5513" name="ShowEmpty"/>
+          <node xmi:type="uml:OpaqueAction" xmi:id="EAID_1446C38D86EF" name="RevealAndRate"/>
+          <node xmi:type="uml:OpaqueAction" xmi:id="EAID_91E01414AA9F" name="ValidateReview"/>
+          <node xmi:type="uml:OpaqueAction" xmi:id="EAID_7FA82B5D88AB" name="CheckIdempotency"/>
+          <node xmi:type="uml:DecisionNode" xmi:id="EAID_9D9FAB8EF11D" name="DupKeyCheck"/>
+          <node xmi:type="uml:OpaqueAction" xmi:id="EAID_0167BE6D953D" name="ReturnCached"/>
+          <node xmi:type="uml:OpaqueAction" xmi:id="EAID_9AD6287D49B1" name="CalcInterval"/>
+          <node xmi:type="uml:ForkNode" xmi:id="EAID_8BAE93CC1593" name="ForkSave"/>
+          <node xmi:type="uml:OpaqueAction" xmi:id="EAID_74F56BE7ECF1" name="AppendRecord"/>
+          <node xmi:type="uml:OpaqueAction" xmi:id="EAID_5C8A4095A498" name="UpdateSchedule"/>
+          <node xmi:type="uml:ForkNode" xmi:id="EAID_999816A51DE5" name="JoinSave"/>
+          <node xmi:type="uml:OpaqueAction" xmi:id="EAID_CA5A4B45E57E" name="BuildDto"/>
+          <node xmi:type="uml:OpaqueAction" xmi:id="EAID_D8447148FB0B" name="DisplayNext"/>
+          <node xmi:type="uml:ActivityFinalNode" xmi:id="EAID_F575935762F1" name="Final"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_F88097C6C0A3" source="EAID_0DAD40F92EC4" target="EAID_8F34CFE422A5" name="openDueQueue()"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_1EFF3B600AF9" source="EAID_8F34CFE422A5" target="EAID_945A5A904636" name="getDueFlashcards(token)"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_6D8BDFA99AEE" source="EAID_945A5A904636" target="EAID_7C91726F634A" name="findDueByUser(uId, nowUtc)"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_A4C564D74E82" source="EAID_7C91726F634A" target="EAID_7689FACB2808" name=""/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_B15913300E32" source="EAID_7689FACB2808" target="EAID_C77FC91A5513" name="[dueCards == empty]"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_7EFEB0232D74" source="EAID_7689FACB2808" target="EAID_1446C38D86EF" name="[hasDueCards] displayCardFront()"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_8D117AF2E8BD" source="EAID_1446C38D86EF" target="EAID_91E01414AA9F" name="submitRecallResult(rating, key)"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_49ABA5C54D5B" source="EAID_91E01414AA9F" target="EAID_7FA82B5D88AB" name="existsByIdempotencyKey(key)"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_2E0907403B01" source="EAID_7FA82B5D88AB" target="EAID_9D9FAB8EF11D" name=""/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_9644FAE36536" source="EAID_9D9FAB8EF11D" target="EAID_0167BE6D953D" name="[duplicateKey] returnCachedSchedule()"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_F1896BFE805C" source="EAID_9D9FAB8EF11D" target="EAID_9AD6287D49B1" name="[!duplicateKey] calculateNextInterval(prev, rating)"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_D06868BA6BBA" source="EAID_9AD6287D49B1" target="EAID_8BAE93CC1593" name=""/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_A8AEE21CBB76" source="EAID_8BAE93CC1593" target="EAID_74F56BE7ECF1" name="appendRecord()"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_5A57F766CAAF" source="EAID_8BAE93CC1593" target="EAID_5C8A4095A498" name="applySchedule()"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_C624BA0263C0" source="EAID_74F56BE7ECF1" target="EAID_999816A51DE5" name=""/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_EAEBF162BBF4" source="EAID_5C8A4095A498" target="EAID_999816A51DE5" name=""/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_EFB37892DF6C" source="EAID_999816A51DE5" target="EAID_CA5A4B45E57E" name="toScheduleDto()"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_4F6BB656FCA0" source="EAID_CA5A4B45E57E" target="EAID_D8447148FB0B" name="displayNextReviewDate()"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_E1466DEF7602" source="EAID_D8447148FB0B" target="EAID_F575935762F1" name="[queueEmpty]"/>
+        </packagedElement>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="EAPK_48B8A9221906" name="03_Interaction_And_Collaboration_Model">
+        <packagedElement xmi:type="uml:Interaction" xmi:id="EAID_4A1FEC17A0CA" name="Smart_Review_And_Next_Interval_Scheduling" visibility="public">
+          <lifeline xmi:type="uml:Lifeline" xmi:id="EAID_A0263A6C1821" name="Student"/>
+          <lifeline xmi:type="uml:Lifeline" xmi:id="EAID_711967F5FC56" name="FlashcardUI"/>
+          <lifeline xmi:type="uml:Lifeline" xmi:id="EAID_C16A75703CEA" name="FlashcardController"/>
+          <lifeline xmi:type="uml:Lifeline" xmi:id="EAID_8A10CC05667A" name="AuthServiceClient"/>
+          <lifeline xmi:type="uml:Lifeline" xmi:id="EAID_FC8587EEF66E" name="SpacedRepetitionScheduler"/>
+          <lifeline xmi:type="uml:Lifeline" xmi:id="EAID_C1697DEE11F4" name="Flashcard"/>
+          <lifeline xmi:type="uml:Lifeline" xmi:id="EAID_FD54560CFFD4" name="ReviewRecord"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_17A5D4111E99" name="1: openDueReviewQueue()" messageSort="synchCall"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_2C4F23EEC486" name="2: getDueFlashcards(token)" messageSort="synchCall"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_626D9C8F28E0" name="2.1: verifyToken(token)" messageSort="synchCall"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_668F7A34484A" name="2.2: findDueByUser(userId, nowUtc)" messageSort="synchCall"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_DA461FA5C478" name="3: revealAndRate(cardId, rating)" messageSort="synchCall"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_42723369E55E" name="3.1: submitRecallResult(token, cardId, rating, idempotencyKey)" messageSort="synchCall"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_CA2EB23926B3" name="3.2: existsByIdempotencyKey(idempotencyKey)" messageSort="synchCall"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_255195B2BC34" name="3.3: findOwnedCard(cardId, userId)" messageSort="synchCall"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_2F9DBCFFA2B0" name="3.4: calculateNextInterval(prevInterval, rating)" messageSort="synchCall"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_D53B5469E45E" name="3.5: appendImmutableRecord(cardId, key, rating, prev, next, nowUtc)" messageSort="synchCall"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_84F7A0547F6D" name="3.6: applyReviewSchedule(nextIntervalMinutes, nextReviewAtUtc)" messageSort="synchCall"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_DD9F9CC4BEF9" name="4: displayNextReviewDate(scheduleDto)" messageSort="synchCall"/>
+        </packagedElement>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="EAPK_A388F8C59675" name="04_Class_Model">
+        <packagedElement xmi:type="uml:Class" xmi:id="EAID_C181987A6739" name="FlashcardUI" visibility="public">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_258FB3FCAB4A" name="activeUserId" visibility="private"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_327FB98DC80B" name="openDueReviewQueue" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_98ACD572DAA5" name="revealAndRate" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_1411D31A2694" name="renderDueCards" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_DDD03E397C26" name="displayNextReviewDate" visibility="public"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="EAID_A63FD926F578" name="FlashcardController" visibility="public">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_178D8B4F05D3" name="scheduler" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_D3893B8D7676" name="authClient" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_B37574489861" name="assessmentClient" visibility="private"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_CF1A693F1278" name="createFromQuestion" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_4542F995D8FF" name="createFromNote" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_CBA6A4B65DC4" name="updateFlashcard" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_97A209A5A716" name="archiveFlashcard" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_C6972E1EC9A3" name="getDueFlashcards" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_1F8D35023357" name="submitRecallResult" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_24A29E036165" name="getReviewHistory" visibility="public"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="EAID_DAAA54026897" name="SpacedRepetitionScheduler" visibility="public">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_4B9110BAD8CB" name="MAX_INTERVAL_MINUTES" visibility="private"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_ADA459AF9277" name="calculateNextInterval" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_C7CDE0AC44FB" name="computeNextReviewUtc" visibility="public"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Interface" xmi:id="EAID_4B76CF68CEB4" name="AssessmentServiceClient" visibility="public">
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_76BD88ECE151" name="fetchQuestionContent" visibility="public"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Interface" xmi:id="EAID_0502E1E53F7C" name="AuthServiceClient" visibility="public">
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_7F418146651E" name="verifyToken" visibility="public"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="EAID_226FA46AFFBC" name="Flashcard" visibility="public">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_15780CC16B3A" name="cardId" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_E6B7E8AAA3F4" name="userId" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_D0A63693C181" name="notebookEntryId" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_2C28592BDFEB" name="personalNoteId" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_7E64008BF7EF" name="sourceType" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_267A9110DB67" name="frontContent" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_BF33CEF86C2E" name="backContent" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_BE776574A5CD" name="currentIntervalMinutes" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_0763362DF618" name="nextReviewAtUtc" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_4CDCA752A7D9" name="status" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_AB49A666B455" name="createdAtUtc" visibility="private"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_8D6FFBD3C430" name="createFromQuestion" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_D14CEC8DACF2" name="createFromNote" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_7822A2689911" name="findDueByUser" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_376CA7004EC5" name="findOwnedCard" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_C0E2E020E2A7" name="updateContent" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_A9EA31E3F6D9" name="applyReviewSchedule" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_ADBED1B1D870" name="archive" visibility="public"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="EAID_3FE2ED6E1B85" name="ReviewRecord" visibility="public">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_53DFE12CE1D7" name="recordId" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_8624BE1D03D1" name="cardId" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_973EC1D77D3A" name="userId" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_3CD254DA76E4" name="idempotencyKey" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_F882F6A34ABF" name="rating" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_D20D78FF3679" name="previousIntervalMinutes" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_C25D6407C140" name="assignedIntervalMinutes" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_99E047302939" name="reviewedAtUtc" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_5FB6C83F852C" name="scheduledNextAtUtc" visibility="private"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_9B9EE0D2B685" name="existsByIdempotencyKey" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_AD2779A3B2E2" name="appendImmutableRecord" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_4D0A6CD5B451" name="findHistoryByCard" visibility="public"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="EAID_CB9ADC2F140F" name="NotebookEntry" visibility="public">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_4B28790B103F" name="entryId" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_61777DB0EB6E" name="userId" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_769D53135D83" name="questionId" visibility="private"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_7AF7C2D83848" name="getEntryId" visibility="public"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Enumeration" xmi:id="EAID_1105B583FAF0" name="RecallRating" visibility="public">
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="EAID_47D85F7F83A1" name="FAILED"/>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="EAID_0FE560FD4341" name="HARD"/>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="EAID_53AA4A7191B8" name="GOOD"/>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="EAID_4B91D9F43718" name="EASY"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Enumeration" xmi:id="EAID_2757E69E3B96" name="FlashcardSourceType" visibility="public">
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="EAID_1F7BBFF30946" name="QUESTION"/>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="EAID_719F343D68E8" name="PERSONAL_NOTE"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Enumeration" xmi:id="EAID_2124C2994185" name="CardStatus" visibility="public">
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="EAID_F912BF654725" name="ACTIVE"/>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="EAID_E364D1D7D2B9" name="ARCHIVED"/>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="EAID_913498D42F7A" name="SOURCE_UNAVAILABLE"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Association" xmi:id="EAID_1E249E557CBB" name="Flashcard_ReviewRecord">
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_87C41412505D" type="EAID_226FA46AFFBC" association="EAID_1E249E557CBB" aggregation="composite"/>
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_CA2D43267F08" type="EAID_3FE2ED6E1B85" association="EAID_1E249E557CBB"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Association" xmi:id="EAID_D10018C67913" name="Flashcard_NotebookEntry">
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_597A1651BB79" type="EAID_226FA46AFFBC" association="EAID_D10018C67913" />
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_3EE6B62B0782" type="EAID_CB9ADC2F140F" association="EAID_D10018C67913"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_33737DA4E115" client="EAID_C181987A6739" supplier="EAID_A63FD926F578"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_4446E997C496" client="EAID_A63FD926F578" supplier="EAID_DAAA54026897"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_2E805281ABB4" client="EAID_A63FD926F578" supplier="EAID_4B76CF68CEB4"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_66AA9C4BED80" client="EAID_A63FD926F578" supplier="EAID_0502E1E53F7C"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_EB41CD45D9CD" client="EAID_A63FD926F578" supplier="EAID_226FA46AFFBC"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_21CC0D51DC40" client="EAID_A63FD926F578" supplier="EAID_3FE2ED6E1B85"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="EAPK_7294E2B326DC" name="05_StateMachine_Model">
+        <packagedElement xmi:type="uml:StateMachine" xmi:id="EAID_0F6048658BD9" name="Flashcard_Lifecycle" visibility="public">
+          <region xmi:type="uml:Region" xmi:id="EAID_C3E4CA13B5B3" name="Region1">
+            <subvertex xmi:type="uml:Pseudostate" xmi:id="EAID_C6472068B9A8" name="Initial" kind="initial"/>
+            <subvertex xmi:type="uml:State" xmi:id="EAID_08A86668C00E" name="Due"/>
+            <subvertex xmi:type="uml:State" xmi:id="EAID_64951EBEE910" name="FrontDisplayed"/>
+            <subvertex xmi:type="uml:State" xmi:id="EAID_C8E7DACB743E" name="AnswerRevealed"/>
+            <subvertex xmi:type="uml:State" xmi:id="EAID_7B3F44BB450C" name="Scheduled"/>
+            <subvertex xmi:type="uml:State" xmi:id="EAID_AECBA963661A" name="SourceUnavailable"/>
+            <subvertex xmi:type="uml:State" xmi:id="EAID_D9EE055F88AD" name="Archived"/>
+            <subvertex xmi:type="uml:FinalState" xmi:id="EAID_FCF09F0316C9" name="Final"/>
+            <transition xmi:type="uml:Transition" xmi:id="EAID_986E272CA489" source="EAID_C6472068B9A8" target="EAID_08A86668C00E" name="createCard()"/>
+            <transition xmi:type="uml:Transition" xmi:id="EAID_5B9A8ADDD0AA" source="EAID_08A86668C00E" target="EAID_64951EBEE910" name="openCard() [isDue]"/>
+            <transition xmi:type="uml:Transition" xmi:id="EAID_22AADD172A24" source="EAID_64951EBEE910" target="EAID_C8E7DACB743E" name="flipCard()"/>
+            <transition xmi:type="uml:Transition" xmi:id="EAID_4D5816D0AD47" source="EAID_C8E7DACB743E" target="EAID_7B3F44BB450C" name="submitRecallResult(r, key) [!duplicateKey] / calculateNextInterval()"/>
+            <transition xmi:type="uml:Transition" xmi:id="EAID_0496E3A9D367" source="EAID_7B3F44BB450C" target="EAID_08A86668C00E" name="clockTick() [serverNowUtc &gt;= nextReviewAtUtc]"/>
+            <transition xmi:type="uml:Transition" xmi:id="EAID_97E307188CD1" source="EAID_08A86668C00E" target="EAID_AECBA963661A" name="onBankQuestionDeleted() [source == QUESTION]"/>
+            <transition xmi:type="uml:Transition" xmi:id="EAID_C2EEA9825794" source="EAID_7B3F44BB450C" target="EAID_AECBA963661A" name="onBankQuestionDeleted()"/>
+            <transition xmi:type="uml:Transition" xmi:id="EAID_65DFBE3E1A5A" source="EAID_08A86668C00E" target="EAID_D9EE055F88AD" name="archiveFlashcard() [ownerConfirmed]"/>
+            <transition xmi:type="uml:Transition" xmi:id="EAID_4C0D86508A74" source="EAID_7B3F44BB450C" target="EAID_D9EE055F88AD" name="archiveFlashcard() [ownerConfirmed]"/>
+            <transition xmi:type="uml:Transition" xmi:id="EAID_CCAC35348AF4" source="EAID_AECBA963661A" target="EAID_D9EE055F88AD" name="archiveFlashcard() [ownerConfirmed]"/>
+            <transition xmi:type="uml:Transition" xmi:id="EAID_841EFF46581E" source="EAID_D9EE055F88AD" target="EAID_FCF09F0316C9" name="retentionExpired() [archivedDays &gt; limit] / purge()"/>
+          </region>
+        </packagedElement>
+      </packagedElement>
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

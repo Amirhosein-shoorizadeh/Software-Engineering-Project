@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.1" xmlns:uml="http://schema.omg.org/spec/UML/2.1" xmlns:xmi="http://schema.omg.org/spec/XMI/2.1">
+  <xmi:Documentation exporter="Enterprise Architect" exporterVersion="6.5"/>
+  <uml:Model xmi:type="uml:Model" name="Scenario3_CustomExam_Results_Mohammadamin_Baghbanvali_40331007" visibility="public">
+    <packagedElement xmi:type="uml:Package" xmi:id="EAPK_345B81F20033" name="Scenario3_CustomExam_Results_Mohammadamin_Baghbanvali_40331007">
+      <packagedElement xmi:type="uml:Package" xmi:id="EAPK_DC1E51858F89" name="01_UseCase_Model">
+        <packagedElement xmi:type="uml:Actor" xmi:id="EAID_69A2E1BC4A06" name="Student" visibility="public"/>
+        <packagedElement xmi:type="uml:Actor" xmi:id="EAID_2BE5E7F79497" name="AssessmentService" visibility="public"/>
+        <packagedElement xmi:type="uml:Actor" xmi:id="EAID_1D1AB5E03D44" name="AuthService" visibility="public"/>
+        <packagedElement xmi:type="uml:Actor" xmi:id="EAID_DB2CA1B5E77D" name="PersonalNotebookSubsystem" visibility="public"/>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_3FFDC27A7700" name="Configure Exam Filters" visibility="public">
+        </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_B9EFC11DEBA4" name="Check Bank Question Availability" visibility="public">
+        </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_44DB7AF326FF" name="Generate Custom Exam" visibility="public">
+        </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_913A2BB01438" name="Confirm Reduced Question Count" visibility="public">
+        </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_EB860D9C2B47" name="Save Answer During Active Exam" visibility="public">
+        </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_89B91A6A1BBD" name="Finalize &amp; View Exam Result" visibility="public">
+        </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_A653D43CDE44" name="Add Wrong Answers to Personal Notebook" visibility="public">
+        </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_108188D09520" name="Authenticate Student Token" visibility="public">
+        </packagedElement>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_8ABA2E80B75A" client="EAID_3FFDC27A7700" supplier="EAID_B9EFC11DEBA4" name="include"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_59D395D10D8A" client="EAID_44DB7AF326FF" supplier="EAID_3FFDC27A7700" name="include"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_36609B34545F" client="EAID_44DB7AF326FF" supplier="EAID_B9EFC11DEBA4" name="include"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_E5C4A1DEDEB0" client="EAID_44DB7AF326FF" supplier="EAID_108188D09520" name="include"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_3C4A7EA882AD" client="EAID_EB860D9C2B47" supplier="EAID_108188D09520" name="include"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_1FB2646598EC" client="EAID_89B91A6A1BBD" supplier="EAID_108188D09520" name="include"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_FAAAF63CFE25" client="EAID_913A2BB01438" supplier="EAID_44DB7AF326FF" name="extend"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_61D5274894ED" client="EAID_A653D43CDE44" supplier="EAID_89B91A6A1BBD" name="extend"/>
+        <packagedElement xmi:type="uml:Association" xmi:id="EAID_6FA66927BE39" visibility="public">
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_F242486901C3" type="EAID_69A2E1BC4A06" association="EAID_6FA66927BE39"/>
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_97B403A314FF" type="EAID_3FFDC27A7700" association="EAID_6FA66927BE39"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Association" xmi:id="EAID_6C152F292D15" visibility="public">
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_5FD21AD7AD5F" type="EAID_69A2E1BC4A06" association="EAID_6C152F292D15"/>
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_223A08A8764E" type="EAID_44DB7AF326FF" association="EAID_6C152F292D15"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Association" xmi:id="EAID_0B109FEB27F7" visibility="public">
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_9485D64D6327" type="EAID_69A2E1BC4A06" association="EAID_0B109FEB27F7"/>
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_644C1CB4FAE8" type="EAID_EB860D9C2B47" association="EAID_0B109FEB27F7"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Association" xmi:id="EAID_D2EF01DC5187" visibility="public">
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_37A8D6779D99" type="EAID_69A2E1BC4A06" association="EAID_D2EF01DC5187"/>
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_09755BF945D5" type="EAID_89B91A6A1BBD" association="EAID_D2EF01DC5187"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Association" xmi:id="EAID_D694A0AE95F7" visibility="public">
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_C36D32C31476" type="EAID_2BE5E7F79497" association="EAID_D694A0AE95F7"/>
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_CFCF46A9182B" type="EAID_B9EFC11DEBA4" association="EAID_D694A0AE95F7"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Association" xmi:id="EAID_BDFEA6597BFA" visibility="public">
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_C091C1B64DD6" type="EAID_2BE5E7F79497" association="EAID_BDFEA6597BFA"/>
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_44BF64182499" type="EAID_89B91A6A1BBD" association="EAID_BDFEA6597BFA"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Association" xmi:id="EAID_AC16C2BF17E9" visibility="public">
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_88D13EB122FC" type="EAID_DB2CA1B5E77D" association="EAID_AC16C2BF17E9"/>
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_528F7323737F" type="EAID_A653D43CDE44" association="EAID_AC16C2BF17E9"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Association" xmi:id="EAID_A5EACB54E8CE" visibility="public">
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_6FEB5D4C3C23" type="EAID_1D1AB5E03D44" association="EAID_A5EACB54E8CE"/>
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_7311F30BC393" type="EAID_108188D09520" association="EAID_A5EACB54E8CE"/>
+        </packagedElement>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="EAPK_C3512FB87461" name="02_Activity_Model">
+        <packagedElement xmi:type="uml:Activity" xmi:id="EAID_3AA1DAE1F7C9" name="CustomExam_Generation_Answering_ResultExport" visibility="public">
+          <group xmi:type="uml:ActivityPartition" xmi:id="EAID_0D21C07BF2C5" name="Student / CustomExamUI"/>
+          <group xmi:type="uml:ActivityPartition" xmi:id="EAID_43FBD2DB10F1" name="CustomExamController"/>
+          <group xmi:type="uml:ActivityPartition" xmi:id="EAID_13853A6AC6C4" name="CustomExam &amp; ExamQuestionItem"/>
+          <group xmi:type="uml:ActivityPartition" xmi:id="EAID_107AF2DFC5C2" name="Assessment &amp; Notebook Clients"/>
+          <node xmi:type="uml:InitialNode" xmi:id="EAID_295FC9BFF32C" name="Initial"/>
+          <node xmi:type="uml:OpaqueAction" xmi:id="EAID_4C44A295A4D8" name="ConfigFilters"/>
+          <node xmi:type="uml:OpaqueAction" xmi:id="EAID_7E79BF91B691" name="ValidateInput"/>
+          <node xmi:type="uml:OpaqueAction" xmi:id="EAID_B89AAEA3751A" name="CountQuestions"/>
+          <node xmi:type="uml:DecisionNode" xmi:id="EAID_C2AA250CB1AA" name="AvailCheck"/>
+          <node xmi:type="uml:OpaqueAction" xmi:id="EAID_FCF9D9CC604F" name="ShowZero"/>
+          <node xmi:type="uml:OpaqueAction" xmi:id="EAID_738A9A62DC9A" name="PromptShortage"/>
+          <node xmi:type="uml:DecisionNode" xmi:id="EAID_75B6E06AF770" name="ShortageDecision"/>
+          <node xmi:type="uml:OpaqueAction" xmi:id="EAID_DAA066FCADF2" name="CreateExam"/>
+          <node xmi:type="uml:OpaqueAction" xmi:id="EAID_42225F9FB46F" name="SelectAnswer"/>
+          <node xmi:type="uml:OpaqueAction" xmi:id="EAID_4AD7E7833BF8" name="PersistAnswer"/>
+          <node xmi:type="uml:DecisionNode" xmi:id="EAID_029DC8304FD8" name="ExamLoop"/>
+          <node xmi:type="uml:OpaqueAction" xmi:id="EAID_350ECFE5E4C3" name="FinalizeExam"/>
+          <node xmi:type="uml:OpaqueAction" xmi:id="EAID_84090FEA8105" name="EvaluateAnswers"/>
+          <node xmi:type="uml:OpaqueAction" xmi:id="EAID_87E69A6DFE2E" name="DisplayResult"/>
+          <node xmi:type="uml:DecisionNode" xmi:id="EAID_AB377A3FBE3B" name="ExportCheck"/>
+          <node xmi:type="uml:OpaqueAction" xmi:id="EAID_A935832C1563" name="AtomicExport"/>
+          <node xmi:type="uml:ActivityFinalNode" xmi:id="EAID_8C20846309FD" name="Final"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_6BC5A2523D3E" source="EAID_295FC9BFF32C" target="EAID_4C44A295A4D8" name="configureFilters()"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_5E6844D8400F" source="EAID_4C44A295A4D8" target="EAID_7E79BF91B691" name="checkAvailability(criteria)"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_6B1328F137A9" source="EAID_7E79BF91B691" target="EAID_B89AAEA3751A" name="countMatchingQuestions(criteria)"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_F3779D9FF40F" source="EAID_B89AAEA3751A" target="EAID_C2AA250CB1AA" name=""/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_9B5DC6F4745A" source="EAID_C2AA250CB1AA" target="EAID_FCF9D9CC604F" name="[available == 0]"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_061F455D6127" source="EAID_FCF9D9CC604F" target="EAID_4C44A295A4D8" name="editFilters()"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_C217D878AA67" source="EAID_C2AA250CB1AA" target="EAID_738A9A62DC9A" name="[0 &lt; available &lt; requested] promptShortage()"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_EA13993105B5" source="EAID_738A9A62DC9A" target="EAID_75B6E06AF770" name="userDecision()"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_891530531DEA" source="EAID_75B6E06AF770" target="EAID_4C44A295A4D8" name="[declined]"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_C6044D502FFE" source="EAID_75B6E06AF770" target="EAID_DAA066FCADF2" name="[confirmed] generateExam(approvedCount)"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_D5ECD0F89E0C" source="EAID_C2AA250CB1AA" target="EAID_DAA066FCADF2" name="[available &gt;= requested]"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_2451038BFB78" source="EAID_DAA066FCADF2" target="EAID_42225F9FB46F" name="startExam()"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_1B6F635A720B" source="EAID_42225F9FB46F" target="EAID_4AD7E7833BF8" name="saveAnswer(examId, qId, choice)"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_315C27B81038" source="EAID_4AD7E7833BF8" target="EAID_029DC8304FD8" name="ackSaved()"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_C07B2A7288E9" source="EAID_029DC8304FD8" target="EAID_42225F9FB46F" name="[examActive]"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_C7B9BC7A1589" source="EAID_029DC8304FD8" target="EAID_350ECFE5E4C3" name="finalizeExam(examId)"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_E4B9DE1AB971" source="EAID_350ECFE5E4C3" target="EAID_84090FEA8105" name="evaluateAnswers()"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_AB3AEC7B9A3D" source="EAID_84090FEA8105" target="EAID_87E69A6DFE2E" name="applyResult(gradingResult)"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_55F8D48A4829" source="EAID_87E69A6DFE2E" target="EAID_AB377A3FBE3B" name=""/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_6C3E4B391FEE" source="EAID_AB377A3FBE3B" target="EAID_A935832C1563" name="[exportWrongSelected] batchAddWrongQuestions()"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_6530FED012A2" source="EAID_A935832C1563" target="EAID_8C20846309FD" name="exportConfirmed()"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_35A26B0946E6" source="EAID_AB377A3FBE3B" target="EAID_8C20846309FD" name="[doneViewing]"/>
+        </packagedElement>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="EAPK_33574FEE800D" name="03_Interaction_And_Collaboration_Model">
+        <packagedElement xmi:type="uml:Interaction" xmi:id="EAID_A7B4F4B5E43A" name="CustomExam_Generation_Answering_And_Export" visibility="public">
+          <lifeline xmi:type="uml:Lifeline" xmi:id="EAID_A39C0774F0C5" name="Student"/>
+          <lifeline xmi:type="uml:Lifeline" xmi:id="EAID_7C1085566111" name="CustomExamUI"/>
+          <lifeline xmi:type="uml:Lifeline" xmi:id="EAID_8D5ED9C0B428" name="CustomExamController"/>
+          <lifeline xmi:type="uml:Lifeline" xmi:id="EAID_68CA7119F99C" name="AuthServiceClient"/>
+          <lifeline xmi:type="uml:Lifeline" xmi:id="EAID_8BAC9376ED96" name="AssessmentServiceClient"/>
+          <lifeline xmi:type="uml:Lifeline" xmi:id="EAID_0D835547C871" name="CustomExam"/>
+          <lifeline xmi:type="uml:Lifeline" xmi:id="EAID_DFDE542BBDCC" name="NotebookController"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_35789C161CC8" name="1: configureAndCheckExam(criteria)" messageSort="synchCall"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_9F5981C84A96" name="1.1: checkAvailability(token, criteria)" messageSort="synchCall"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_15D6F16EF2D1" name="1.2: verifyToken(token)" messageSort="synchCall"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_F695DDCABE7E" name="1.3: countMatchingQuestions(criteria)" messageSort="synchCall"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_A3B93FDB4441" name="1.4: promptShortageConfirmation(availableCount)" messageSort="synchCall"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_BB9EFD5B6249" name="1.5: confirmReducedCount(approvedCount)" messageSort="synchCall"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_B758501B6BE6" name="2: fetchUniqueQuestions(criteria, approvedCount)" messageSort="synchCall"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_31103B9320B4" name="2.2: createExamWithItems(userId, criteria, uniqueQuestions)" messageSort="synchCall"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_6118E52BB8B2" name="3: selectOption(qId, choice)" messageSort="synchCall"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_53CACA32EB5F" name="3.1: saveAnswer(token, examId, qId, choice)" messageSort="synchCall"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_7115DBE6746C" name="3.2: persistAnswer(qId, choice, nowUtc)" messageSort="synchCall"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_EF0E7F70C4A2" name="4: submitExam(examId)" messageSort="synchCall"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_C7A64C99C9A9" name="4.1: finalizeExam(token, examId)" messageSort="synchCall"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_1AA32F8115CF" name="4.2: evaluateAnswers(examId, submittedAnswers)" messageSort="synchCall"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_943866E018A6" name="4.3: recordExamResult(correct, wrong, blank, elapsedSec)" messageSort="synchCall"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_A3B73164546D" name="5: addWrongAnswersToNotebook(token, examId, wrongQIds)" messageSort="synchCall"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_11204130269E" name="5.1: batchAddWrongQuestions(userId, wrongQIds)" messageSort="synchCall"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_CCB33059A2D1" name="6: showResultAndExportStatus()" messageSort="synchCall"/>
+        </packagedElement>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="EAPK_3750FFE3BF19" name="04_Class_Model">
+        <packagedElement xmi:type="uml:Class" xmi:id="EAID_14DDF898555D" name="CustomExamUI" visibility="public">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_B6BF597CB744" name="activeUserId" visibility="private"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_6BF030B47DCC" name="configureAndCheckExam" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_C1ECA103E851" name="promptShortageConfirmation" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_BDF035FB7AAD" name="selectOption" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_1D98F0C1DB2F" name="displayExamResult" visibility="public"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="EAID_830D9464FA33" name="CustomExamController" visibility="public">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_8EBC14D750A4" name="authClient" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_A8AB44D4263A" name="assessmentClient" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_B0DBD39501EC" name="notebookController" visibility="private"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_2D823DCEFE9E" name="checkAvailability" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_55D9FCE6298D" name="generateExam" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_EDF85D661369" name="saveAnswer" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_36822099AA16" name="finalizeExam" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_0A81E82FADF3" name="getExamResult" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_D22B20F6D933" name="addWrongAnswersToNotebook" visibility="public"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Interface" xmi:id="EAID_1286A78841A4" name="AssessmentServiceClient" visibility="public">
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_DF493183F343" name="countMatchingQuestions" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_B41F7CAF6E12" name="fetchUniqueQuestions" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_F4B590978338" name="evaluateAnswers" visibility="public"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Interface" xmi:id="EAID_764EBDE516FC" name="AuthServiceClient" visibility="public">
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_C1E95A75E8FC" name="verifyToken" visibility="public"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="EAID_3FB8D0014CC2" name="NotebookController" visibility="public">
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_A0EFFE98CCD6" name="batchAddWrongQuestions" visibility="public"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="EAID_F8E6CCFCC9B7" name="CustomExam" visibility="public">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_8887A42451A3" name="examId" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_7E45C3F21058" name="userId" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_56E32F36BE61" name="filters" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_19E091AF349B" name="actualQuestionCount" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_D5FB06BF116A" name="durationMinutes" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_8812805C6186" name="status" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_BE1523799EFA" name="startedAtUtc" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_44CD85350B61" name="finishedAtUtc" visibility="private"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_0DE64671CEB6" name="createExamWithItems" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_BCC93A689715" name="persistAnswer" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_ACCF9AA43193" name="finalize" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_C24AE98F5704" name="recordExamResult" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_8433BBF1DE29" name="isOwner" visibility="public"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="EAID_270B90B0C5A9" name="ExamQuestionItem" visibility="public">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_810B90955B9A" name="itemId" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_F4130324C975" name="examId" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_A828CC320A18" name="questionId" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_5C1ACA2F2A04" name="orderIndex" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_4D4CDCFE331B" name="selectedOption" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_56CFDF727B86" name="isCorrect" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_B8F9A821659F" name="answeredAtUtc" visibility="private"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_F54301668332" name="updateAnswer" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_00BD0A009277" name="markEvaluated" visibility="public"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="EAID_AC3B335EA2E5" name="ExamResultSummary" visibility="public">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_FF263684BD8F" name="resultId" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_0A1A725630C1" name="examId" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_76CCC801B1A7" name="correctCount" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_F3DC247D12CB" name="wrongCount" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_32093E056619" name="unansweredCount" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_7577A6003A81" name="elapsedSeconds" visibility="private"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_5C8C3838D7BE" name="verifyCountsEqualActualTotal" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_0EEB2214D711" name="getWrongQuestionIds" visibility="public"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="EAID_721E0D4456D7" name="ExamFilterCriteria" visibility="public">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_25DA2559C2EF" name="subjectId" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_F3440E4529E2" name="topicIds" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_C92DD550FEC6" name="difficultyLevel" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_DD7640150C61" name="requestedCount" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_E980767962EA" name="durationMinutes" visibility="private"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_5A19850F54E2" name="validatePositiveCounts" visibility="public"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Enumeration" xmi:id="EAID_3A69885FCE17" name="DifficultyLevel" visibility="public">
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="EAID_C68F7C6A3283" name="EASY"/>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="EAID_43222A54ACD4" name="MEDIUM"/>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="EAID_B0B33A503CA3" name="HARD"/>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="EAID_91FA4545103F" name="MIXED"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Enumeration" xmi:id="EAID_C8DD70989F33" name="ExamStatus" visibility="public">
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="EAID_C387E3C55699" name="CHECKING_AVAILABILITY"/>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="EAID_74B70B904726" name="PENDING_CONFIRMATION"/>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="EAID_039F5D686FD3" name="IN_PROGRESS"/>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="EAID_8DB8993FA186" name="GRADING"/>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="EAID_13C22E4364D7" name="GRADED"/>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="EAID_42CCD5307DCB" name="CANCELLED"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Association" xmi:id="EAID_323992750FC6" name="CustomExam_ExamQuestionItem">
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_C6E642C532C0" type="EAID_F8E6CCFCC9B7" association="EAID_323992750FC6" aggregation="composite"/>
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_05FB4CC94071" type="EAID_270B90B0C5A9" association="EAID_323992750FC6"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Association" xmi:id="EAID_FDB036B0816B" name="CustomExam_ExamResultSummary">
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_C08A8BE36FF4" type="EAID_F8E6CCFCC9B7" association="EAID_FDB036B0816B" aggregation="composite"/>
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_D4B090151052" type="EAID_AC3B335EA2E5" association="EAID_FDB036B0816B"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_06CACA3604B0" client="EAID_14DDF898555D" supplier="EAID_830D9464FA33"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_DD88AD21BA3B" client="EAID_830D9464FA33" supplier="EAID_1286A78841A4"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_ADD0A2ECDA41" client="EAID_830D9464FA33" supplier="EAID_764EBDE516FC"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_23DF421296DC" client="EAID_830D9464FA33" supplier="EAID_3FB8D0014CC2"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_4A682BFEF4A9" client="EAID_830D9464FA33" supplier="EAID_F8E6CCFCC9B7"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_5FB66D8BE5EE" client="EAID_F8E6CCFCC9B7" supplier="EAID_721E0D4456D7"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="EAPK_F304ADBF2FE6" name="05_StateMachine_Model">
+        <packagedElement xmi:type="uml:StateMachine" xmi:id="EAID_4FB7A4C2EAA8" name="CustomExam_Lifecycle" visibility="public">
+          <region xmi:type="uml:Region" xmi:id="EAID_AA0247E2E985" name="Region1">
+            <subvertex xmi:type="uml:Pseudostate" xmi:id="EAID_69C1CDC8303C" name="Initial" kind="initial"/>
+            <subvertex xmi:type="uml:State" xmi:id="EAID_E1539028C6CB" name="CheckingAvailability"/>
+            <subvertex xmi:type="uml:State" xmi:id="EAID_F4D8B0A33D7C" name="PendingShortageConfirmation"/>
+            <subvertex xmi:type="uml:State" xmi:id="EAID_712A6A866CAE" name="InProgress"/>
+            <subvertex xmi:type="uml:State" xmi:id="EAID_B126A92F0E59" name="Grading"/>
+            <subvertex xmi:type="uml:State" xmi:id="EAID_B9618EEC95FE" name="Graded"/>
+            <subvertex xmi:type="uml:State" xmi:id="EAID_4CDE91F22632" name="Cancelled"/>
+            <subvertex xmi:type="uml:FinalState" xmi:id="EAID_1D5C3CF5E3C6" name="Final"/>
+            <transition xmi:type="uml:Transition" xmi:id="EAID_906EA0B54D5F" source="EAID_69C1CDC8303C" target="EAID_E1539028C6CB" name="checkAvailability()"/>
+            <transition xmi:type="uml:Transition" xmi:id="EAID_1FC5D9055507" source="EAID_E1539028C6CB" target="EAID_F4D8B0A33D7C" name="[0 &lt; avail &lt; req]"/>
+            <transition xmi:type="uml:Transition" xmi:id="EAID_E74603CF05EE" source="EAID_E1539028C6CB" target="EAID_712A6A866CAE" name="[avail &gt;= req] / createExamWithItems()"/>
+            <transition xmi:type="uml:Transition" xmi:id="EAID_9CA127F13F77" source="EAID_E1539028C6CB" target="EAID_4CDE91F22632" name="[avail == 0] / showNoMatch()"/>
+            <transition xmi:type="uml:Transition" xmi:id="EAID_AAE81CA4151B" source="EAID_F4D8B0A33D7C" target="EAID_712A6A866CAE" name="confirmReducedCount(avail) [stockStillAvailable] / createExam()"/>
+            <transition xmi:type="uml:Transition" xmi:id="EAID_ECD7F7C07132" source="EAID_F4D8B0A33D7C" target="EAID_4CDE91F22632" name="cancelOrEditFilters()"/>
+            <transition xmi:type="uml:Transition" xmi:id="EAID_6D2B71DB130E" source="EAID_712A6A866CAE" target="EAID_B126A92F0E59" name="finalizeExam() [manualSubmit || timeExpired]"/>
+            <transition xmi:type="uml:Transition" xmi:id="EAID_27A12023C0B7" source="EAID_B126A92F0E59" target="EAID_B9618EEC95FE" name="onGradingSuccess() [countsValid]"/>
+            <transition xmi:type="uml:Transition" xmi:id="EAID_7050764A2CE0" source="EAID_B9618EEC95FE" target="EAID_1D5C3CF5E3C6" name="archiveOrFinish()"/>
+            <transition xmi:type="uml:Transition" xmi:id="EAID_5C76F3201317" source="EAID_4CDE91F22632" target="EAID_1D5C3CF5E3C6" name="closeDraft()"/>
+          </region>
+        </packagedElement>
+      </packagedElement>
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

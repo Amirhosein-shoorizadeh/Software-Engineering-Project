@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.1" xmlns:uml="http://schema.omg.org/spec/UML/2.1" xmlns:xmi="http://schema.omg.org/spec/XMI/2.1">
+  <xmi:Documentation exporter="Enterprise Architect" exporterVersion="6.5"/>
+  <uml:Model xmi:type="uml:Model" name="Scenario1_Personal_Notebook_Erfan_Rajabi_40331020" visibility="public">
+    <packagedElement xmi:type="uml:Package" xmi:id="EAPK_F7C64D0AAC04" name="Scenario1_Personal_Notebook_Erfan_Rajabi_40331020">
+      <packagedElement xmi:type="uml:Package" xmi:id="EAPK_6D28182FC102" name="01_UseCase_Model">
+        <packagedElement xmi:type="uml:Actor" xmi:id="EAID_DA2E5E632669" name="Student" visibility="public"/>
+        <packagedElement xmi:type="uml:Actor" xmi:id="EAID_F1F4A58805FF" name="AssessmentService" visibility="public"/>
+        <packagedElement xmi:type="uml:Actor" xmi:id="EAID_B2B4D970DAE8" name="AuthService" visibility="public"/>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_BBCD4B9021EB" name="Add Question to Notebook" visibility="public">
+        </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_97A76B7909A6" name="Validate Question in Bank" visibility="public">
+        </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_DB612E7A4F7D" name="Check Duplicate Entry" visibility="public">
+        </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_20E7126918E0" name="Record Mistake Reason" visibility="public">
+        </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_8884F2B910B0" name="Edit or Archive Notebook Entry" visibility="public">
+        </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_671BD2390656" name="Manage Personal Note" visibility="public">
+        </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_FDDF0CC6B042" name="Categorize &amp; Tag Entry" visibility="public">
+        </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_90A022161FF2" name="Search &amp; Filter Notebook" visibility="public">
+        </packagedElement>
+        <packagedElement xmi:type="uml:UseCase" xmi:id="EAID_F11A71817195" name="Authenticate Student Token" visibility="public">
+        </packagedElement>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_1293E8DC8848" client="EAID_BBCD4B9021EB" supplier="EAID_97A76B7909A6" name="include"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_44579F1CF7AA" client="EAID_BBCD4B9021EB" supplier="EAID_DB612E7A4F7D" name="include"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_6E1489466E68" client="EAID_BBCD4B9021EB" supplier="EAID_F11A71817195" name="include"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_4363A965C225" client="EAID_8884F2B910B0" supplier="EAID_F11A71817195" name="include"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_56EFFE90AEEE" client="EAID_90A022161FF2" supplier="EAID_F11A71817195" name="include"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_F7D666C986F1" client="EAID_20E7126918E0" supplier="EAID_BBCD4B9021EB" name="extend"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_54C496F4CD8E" client="EAID_671BD2390656" supplier="EAID_8884F2B910B0" name="extend"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_B823E5B4389E" client="EAID_FDDF0CC6B042" supplier="EAID_8884F2B910B0" name="extend"/>
+        <packagedElement xmi:type="uml:Association" xmi:id="EAID_C0CDAED1C2BE" visibility="public">
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_463946D8BD69" type="EAID_DA2E5E632669" association="EAID_C0CDAED1C2BE"/>
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_CEE2169010FF" type="EAID_BBCD4B9021EB" association="EAID_C0CDAED1C2BE"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Association" xmi:id="EAID_F0A2F2CE61BC" visibility="public">
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_B94D76B4157F" type="EAID_DA2E5E632669" association="EAID_F0A2F2CE61BC"/>
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_3DCC2937555A" type="EAID_20E7126918E0" association="EAID_F0A2F2CE61BC"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Association" xmi:id="EAID_D7C98CAA14FA" visibility="public">
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_D861F7106160" type="EAID_DA2E5E632669" association="EAID_D7C98CAA14FA"/>
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_7F055D78A210" type="EAID_8884F2B910B0" association="EAID_D7C98CAA14FA"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Association" xmi:id="EAID_B32FE2CC373B" visibility="public">
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_A3C9C5DA23F5" type="EAID_DA2E5E632669" association="EAID_B32FE2CC373B"/>
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_967CD8F78303" type="EAID_90A022161FF2" association="EAID_B32FE2CC373B"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Association" xmi:id="EAID_966E94610F2C" visibility="public">
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_812195E97ED4" type="EAID_F1F4A58805FF" association="EAID_966E94610F2C"/>
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_06101FD7399A" type="EAID_97A76B7909A6" association="EAID_966E94610F2C"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Association" xmi:id="EAID_E9356C4280E5" visibility="public">
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_2B91CC132BBA" type="EAID_F1F4A58805FF" association="EAID_E9356C4280E5"/>
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_E09C6747B493" type="EAID_FDDF0CC6B042" association="EAID_E9356C4280E5"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Association" xmi:id="EAID_9954AAA369E6" visibility="public">
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_0546C222A98E" type="EAID_B2B4D970DAE8" association="EAID_9954AAA369E6"/>
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_FA07B25F3275" type="EAID_F11A71817195" association="EAID_9954AAA369E6"/>
+        </packagedElement>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="EAPK_9698F898412D" name="02_Activity_Model">
+        <packagedElement xmi:type="uml:Activity" xmi:id="EAID_A77270FE26D3" name="Add_Categorize_Manage_NotebookEntry" visibility="public">
+          <group xmi:type="uml:ActivityPartition" xmi:id="EAID_747E296997E2" name="Student / NotebookUI"/>
+          <group xmi:type="uml:ActivityPartition" xmi:id="EAID_867DBEAEB687" name="NotebookController"/>
+          <group xmi:type="uml:ActivityPartition" xmi:id="EAID_82C4FF2F7675" name="NotebookEntry, Note &amp; Tag"/>
+          <group xmi:type="uml:ActivityPartition" xmi:id="EAID_D7DDE07D2FB5" name="Auth &amp; Assessment Clients"/>
+          <node xmi:type="uml:InitialNode" xmi:id="EAID_C4C6345BA689" name="Initial"/>
+          <node xmi:type="uml:OpaqueAction" xmi:id="EAID_39855E60FB4E" name="SelectQuestion"/>
+          <node xmi:type="uml:OpaqueAction" xmi:id="EAID_BAAEEBA738DE" name="ValidateInput"/>
+          <node xmi:type="uml:OpaqueAction" xmi:id="EAID_9A4927DF181C" name="VerifyAndValidate"/>
+          <node xmi:type="uml:DecisionNode" xmi:id="EAID_1B542C75C143" name="ValidCheck"/>
+          <node xmi:type="uml:OpaqueAction" xmi:id="EAID_B603B25A7920" name="CheckDuplicate"/>
+          <node xmi:type="uml:DecisionNode" xmi:id="EAID_2B2470C82291" name="DupCheck"/>
+          <node xmi:type="uml:OpaqueAction" xmi:id="EAID_8765A04B36D3" name="ReturnExisting"/>
+          <node xmi:type="uml:OpaqueAction" xmi:id="EAID_F747764CF4CD" name="CreateEntry"/>
+          <node xmi:type="uml:DecisionNode" xmi:id="EAID_7FDC4DCA1F20" name="WrongCheck"/>
+          <node xmi:type="uml:OpaqueAction" xmi:id="EAID_0F5F696C16D6" name="SetReason"/>
+          <node xmi:type="uml:ForkNode" xmi:id="EAID_45E7C41D8E5F" name="ForkEnhancements"/>
+          <node xmi:type="uml:OpaqueAction" xmi:id="EAID_19BE92C68EEE" name="SaveNote"/>
+          <node xmi:type="uml:OpaqueAction" xmi:id="EAID_B9AE5611E3C2" name="AttachTags"/>
+          <node xmi:type="uml:ForkNode" xmi:id="EAID_8F553D46BBF8" name="JoinEnhancements"/>
+          <node xmi:type="uml:OpaqueAction" xmi:id="EAID_7543D2BDCC7F" name="DisplayNotebook"/>
+          <node xmi:type="uml:ActivityFinalNode" xmi:id="EAID_FD17DF407197" name="Final"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_DBA5E32A3C46" source="EAID_C4C6345BA689" target="EAID_39855E60FB4E" name="openAddQuestionForm()"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_4790E02ACA3B" source="EAID_39855E60FB4E" target="EAID_BAAEEBA738DE" name="addEntry(token, dto)"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_0FCA390273B2" source="EAID_BAAEEBA738DE" target="EAID_9A4927DF181C" name="verifyToken() + validateQuestion()"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_617EA3981E08" source="EAID_9A4927DF181C" target="EAID_1B542C75C143" name=""/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_495A3EDE4183" source="EAID_1B542C75C143" target="EAID_B603B25A7920" name="[valid] findActiveByUserAndQuestion()"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_530D568AF7E4" source="EAID_B603B25A7920" target="EAID_2B2470C82291" name=""/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_070A6C86FB0E" source="EAID_2B2470C82291" target="EAID_8765A04B36D3" name="[duplicateExists] returnExistingEntry()"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_8A18CA25763D" source="EAID_2B2470C82291" target="EAID_F747764CF4CD" name="[!duplicate] createEntry()"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_8E9CB67BD48B" source="EAID_F747764CF4CD" target="EAID_7FDC4DCA1F20" name=""/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_833DEF705B38" source="EAID_7FDC4DCA1F20" target="EAID_0F5F696C16D6" name="[WRONG] setMistakeReason()"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_296154BC934B" source="EAID_0F5F696C16D6" target="EAID_45E7C41D8E5F" name=""/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_6C4AC4288350" source="EAID_7FDC4DCA1F20" target="EAID_45E7C41D8E5F" name="[BOOKMARKED]"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_B8D42E3FA37B" source="EAID_45E7C41D8E5F" target="EAID_19BE92C68EEE" name="saveNote()"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_7B4061E4416E" source="EAID_45E7C41D8E5F" target="EAID_B9AE5611E3C2" name="updateCategory() &amp; attachTags()"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_A1A822647D18" source="EAID_19BE92C68EEE" target="EAID_8F553D46BBF8" name=""/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_C8B83A969A48" source="EAID_B9AE5611E3C2" target="EAID_8F553D46BBF8" name=""/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_68F37DB60822" source="EAID_8F553D46BBF8" target="EAID_7543D2BDCC7F" name="searchEntries()"/>
+          <edge xmi:type="uml:ControlFlow" xmi:id="EAID_6097D9E03551" source="EAID_7543D2BDCC7F" target="EAID_FD17DF407197" name="archiveEntry()"/>
+        </packagedElement>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="EAPK_BFC7ED0F2DD9" name="03_Interaction_And_Collaboration_Model">
+        <packagedElement xmi:type="uml:Interaction" xmi:id="EAID_2351525395C2" name="Add_Question_To_Personal_Notebook" visibility="public">
+          <lifeline xmi:type="uml:Lifeline" xmi:id="EAID_8AD633D3A493" name="Student"/>
+          <lifeline xmi:type="uml:Lifeline" xmi:id="EAID_29F946E15F05" name="NotebookUI"/>
+          <lifeline xmi:type="uml:Lifeline" xmi:id="EAID_4A4EFD278F2B" name="NotebookController"/>
+          <lifeline xmi:type="uml:Lifeline" xmi:id="EAID_93A751817B62" name="AuthServiceClient"/>
+          <lifeline xmi:type="uml:Lifeline" xmi:id="EAID_4331A376B6E8" name="AssessmentServiceClient"/>
+          <lifeline xmi:type="uml:Lifeline" xmi:id="EAID_2E7679D1AD14" name="NotebookEntry"/>
+          <lifeline xmi:type="uml:Lifeline" xmi:id="EAID_B4FF3B3FE299" name="PersonalNote"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_2A0D813E2611" name="1: openAddQuestionForm(questionId)" messageSort="synchCall"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_3C659539799E" name="2: addEntry(token, reqDto)" messageSort="synchCall"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_632A6EA077A5" name="2.1: verifyToken(token)" messageSort="synchCall"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_06921ADCDAA5" name="2.2: validateQuestion(questionId)" messageSort="synchCall"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_B0C3C10E4B76" name="2.3: findActiveByUserAndQuestion(userId, questionId)" messageSort="synchCall"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_81EC74D491F3" name="2.4: createEntry(userId, questionId, entryType, subjectId, topicId)" messageSort="synchCall"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_16E58109A2F2" name="2.5: setMistakeReason(reason)" messageSort="synchCall"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_7DCD238D3A01" name="2.6: saveNote(entryId, noteText)" messageSort="synchCall"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_4F3311651E01" name="2.7: attachTags(userId, tagNames)" messageSort="synchCall"/>
+          <message xmi:type="uml:Message" xmi:id="EAID_4B6970A6056B" name="3: displayConfirmation(entryDto)" messageSort="synchCall"/>
+        </packagedElement>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="EAPK_282DF3AB6933" name="04_Class_Model">
+        <packagedElement xmi:type="uml:Class" xmi:id="EAID_98A06B4DCBD4" name="NotebookUI" visibility="public">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_7C74563E1355" name="activeUserId" visibility="private"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_4FFF8E114377" name="openAddQuestionForm" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_B88084A179FA" name="submitEntryForm" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_A9B89CB7EFEB" name="displayConfirmation" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_F37CF3E47EAB" name="renderSearchResults" visibility="public"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="EAID_A4B3FDE4F7FA" name="NotebookController" visibility="public">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_AB87C04993B4" name="authClient" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_800EA5AC1ACD" name="assessmentClient" visibility="private"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_3AEF268BF7A8" name="addEntry" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_D45B3F91504D" name="setMistakeReason" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_C3F2B879BFD5" name="saveNote" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_A9FEC5B15FDA" name="updateCategoryAndTags" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_F406928F33AB" name="searchEntries" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_D95B6AF7C353" name="archiveEntry" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_A7F524D9CEE0" name="batchAddWrongQuestions" visibility="public"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Interface" xmi:id="EAID_4439691BA0F1" name="AssessmentServiceClient" visibility="public">
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_CFC6288E6AC7" name="validateQuestion" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_DEA1F38E470E" name="verifySubjectTopic" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_A92C0B06C933" name="fetchQuestionContent" visibility="public"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Interface" xmi:id="EAID_F589732090DC" name="AuthServiceClient" visibility="public">
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_9EE02F83FBA8" name="verifyToken" visibility="public"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="EAID_B4583DAE1072" name="NotebookEntry" visibility="public">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_73FBE0AA670E" name="entryId" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_32E051DD6281" name="userId" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_201EE3D5C18A" name="questionId" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_2594D317A7CA" name="entryType" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_99BDCFBE7262" name="mistakeReason" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_E894A6C9C13B" name="subjectId" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_75832683E93F" name="topicId" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_1F454DEB80D3" name="status" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_296D9E9F8AE5" name="sourceAvailable" visibility="private"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_A46B4BDB7E9A" name="createEntry" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_DA4AE63DEC19" name="findActiveByUserAndQuestion" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_524B221523D3" name="setMistakeReason" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_F7E5E4BA84AE" name="updateCategory" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_300ED472ED9E" name="attachTags" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_53B2AF52810E" name="archive" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_178592A44889" name="markSourceUnavailable" visibility="public"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="EAID_70E80EA72207" name="PersonalNote" visibility="public">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_50EFFED89348" name="noteId" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_602994DECEDF" name="entryId" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_A9FD64F43080" name="content" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_FC38B0E498BF" name="updatedAt" visibility="private"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_D644F9ADC6E0" name="saveNote" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_EE683BFEAADA" name="editNote" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_46C335C67D90" name="deleteNote" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_F1080B9B943E" name="validateLength" visibility="public"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="EAID_02678D3458E5" name="PersonalTag" visibility="public">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_D8ECCE2184DD" name="tagId" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_5272CECF3A1B" name="userId" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_C2E72BE38CD7" name="name" visibility="private"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_86F4D2124FDD" name="findOrCreateTag" visibility="public"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_189FF691CD38" name="suggestTags" visibility="public"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="EAID_58E8EBE17B3A" name="NotebookSearchCriteria" visibility="public">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_A952DD79425A" name="keyword" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_13CFB9F828A5" name="subjectId" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_8D7180B0CC66" name="topicId" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_ABECFD534895" name="entryType" visibility="private"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_1FBE9E13F81E" name="mistakeReason" visibility="private"/>
+          <ownedOperation xmi:type="uml:Operation" xmi:id="EAID_C19175B195A8" name="hasAnyFilter" visibility="public"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Enumeration" xmi:id="EAID_96BFAFBC5348" name="EntryType" visibility="public">
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="EAID_6106D40440A5" name="WRONG"/>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="EAID_F83B38C34363" name="BOOKMARKED"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Enumeration" xmi:id="EAID_E4F178E6E83C" name="EntryStatus" visibility="public">
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="EAID_4A9ED3BC1D79" name="ACTIVE"/>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="EAID_3D74D54CB0B9" name="ARCHIVED"/>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="EAID_006CD3E4BE92" name="SOURCE_UNAVAILABLE"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Enumeration" xmi:id="EAID_5F25B474E702" name="MistakeReason" visibility="public">
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="EAID_B13D0708B4DA" name="CONCEPT_GAP"/>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="EAID_13763A835DC7" name="FORGOT_FORMULA"/>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="EAID_79550D6B596C" name="CALCULATION_ERROR"/>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="EAID_ED7E489AAE77" name="CARELESSNESS"/>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="EAID_325B972DE07D" name="TIME_PRESSURE"/>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="EAID_C2F9CB578A88" name="OPTION_CONFUSION"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Association" xmi:id="EAID_B8268638BA7B" name="NotebookEntry_PersonalNote">
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_963153382F91" type="EAID_B4583DAE1072" association="EAID_B8268638BA7B" aggregation="composite"/>
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_A7D8B06D832C" type="EAID_70E80EA72207" association="EAID_B8268638BA7B"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Association" xmi:id="EAID_B7AE22C87EA9" name="NotebookEntry_PersonalTag">
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_2992CC8D3B72" type="EAID_B4583DAE1072" association="EAID_B7AE22C87EA9" aggregation="shared"/>
+          <ownedEnd xmi:type="uml:Property" xmi:id="EAID_00B53A19F841" type="EAID_02678D3458E5" association="EAID_B7AE22C87EA9"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_6DD7EC053F7F" client="EAID_98A06B4DCBD4" supplier="EAID_A4B3FDE4F7FA"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_C1CB0FFCB888" client="EAID_A4B3FDE4F7FA" supplier="EAID_4439691BA0F1"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_DF5239CCA73F" client="EAID_A4B3FDE4F7FA" supplier="EAID_F589732090DC"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_1F5ED1D67ED4" client="EAID_A4B3FDE4F7FA" supplier="EAID_B4583DAE1072"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_9D3F920458CA" client="EAID_A4B3FDE4F7FA" supplier="EAID_70E80EA72207"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_FD80D479985F" client="EAID_A4B3FDE4F7FA" supplier="EAID_02678D3458E5"/>
+        <packagedElement xmi:type="uml:Dependency" xmi:id="EAID_D31AD16FC80F" client="EAID_A4B3FDE4F7FA" supplier="EAID_58E8EBE17B3A"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="EAPK_E13376B648C0" name="05_StateMachine_Model">
+        <packagedElement xmi:type="uml:StateMachine" xmi:id="EAID_4DC9EBDF35F4" name="NotebookEntry_Lifecycle" visibility="public">
+          <region xmi:type="uml:Region" xmi:id="EAID_976C4242B10D" name="Region1">
+            <subvertex xmi:type="uml:Pseudostate" xmi:id="EAID_DBDC00E34014" name="Initial" kind="initial"/>
+            <subvertex xmi:type="uml:State" xmi:id="EAID_88ACEAC8771B" name="Active_Wrong"/>
+            <subvertex xmi:type="uml:State" xmi:id="EAID_96AD8401638F" name="Active_Bookmarked"/>
+            <subvertex xmi:type="uml:State" xmi:id="EAID_F11EBCFACABB" name="SourceUnavailable"/>
+            <subvertex xmi:type="uml:State" xmi:id="EAID_8AD5E96C41C2" name="Archived"/>
+            <subvertex xmi:type="uml:FinalState" xmi:id="EAID_2CAE66F58AF6" name="Final"/>
+            <transition xmi:type="uml:Transition" xmi:id="EAID_454ACBB1D97C" source="EAID_DBDC00E34014" target="EAID_88ACEAC8771B" name="addEntry() [questionValid &amp;&amp; !duplicate &amp;&amp; type == WRONG] / createEntry()"/>
+            <transition xmi:type="uml:Transition" xmi:id="EAID_C99498351582" source="EAID_DBDC00E34014" target="EAID_96AD8401638F" name="addEntry() [questionValid &amp;&amp; !duplicate &amp;&amp; type == BOOKMARKED] / createEntry()"/>
+            <transition xmi:type="uml:Transition" xmi:id="EAID_2E44F40AD09C" source="EAID_96AD8401638F" target="EAID_88ACEAC8771B" name="setMistakeReason(r) [r in allowedList] / switchToWrong()"/>
+            <transition xmi:type="uml:Transition" xmi:id="EAID_B74DADB2B9A2" source="EAID_88ACEAC8771B" target="EAID_F11EBCFACABB" name="onBankQuestionDeleted() [bankUnavailable] / markSourceUnavailable()"/>
+            <transition xmi:type="uml:Transition" xmi:id="EAID_254161C4DAD2" source="EAID_96AD8401638F" target="EAID_F11EBCFACABB" name="onBankQuestionDeleted() [bankUnavailable] / markSourceUnavailable()"/>
+            <transition xmi:type="uml:Transition" xmi:id="EAID_12CC46473911" source="EAID_88ACEAC8771B" target="EAID_8AD5E96C41C2" name="archiveEntry() [ownerConfirmed] / archive()"/>
+            <transition xmi:type="uml:Transition" xmi:id="EAID_0BAB26051AB6" source="EAID_96AD8401638F" target="EAID_8AD5E96C41C2" name="archiveEntry() [ownerConfirmed] / archive()"/>
+            <transition xmi:type="uml:Transition" xmi:id="EAID_6DEDEC8D96C8" source="EAID_F11EBCFACABB" target="EAID_8AD5E96C41C2" name="archiveEntry() [ownerConfirmed] / archive()"/>
+            <transition xmi:type="uml:Transition" xmi:id="EAID_A825EDF0ED54" source="EAID_8AD5E96C41C2" target="EAID_2CAE66F58AF6" name="retentionExpired() [archivedDays &gt; limit] / purge()"/>
+          </region>
+        </packagedElement>
+      </packagedElement>
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>
